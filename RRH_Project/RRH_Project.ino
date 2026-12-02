@@ -36,11 +36,11 @@ void setup() {
 
   //Interaction 3//
   servo_2.attach(5); //Pin for Servo 2
-  servo_Bed.attach(8); //Pin for Bed Servo (Flipping)
+  servo_Bed.attach(12); //Pin for Bed Servo (Flipping)
   pinMode(interaction_3, INPUT);
 
   //Interaction 4//
-  servo_3.attach(12); //Pin for Servo 3
+  servo_3.attach(8); //Pin for Servo 3
   pinMode(interaction_4, INPUT);
 
   //Interaction 5//
@@ -58,7 +58,7 @@ void loop() {
 
   //Interaction 2//
   if(digitalRead(interaction_2) == HIGH){ //Wolf's tail wags
-    servo_1.write(240);
+    servo_1.write(90);
     delay(200);
     servo_1.write(0);
     delay(200);
@@ -68,10 +68,10 @@ void loop() {
 
   //Interaction 3//
   if(digitalRead(interaction_3) == HIGH){
-    servo_2.write(90);
-    delay(1000);
+    servo_2.write(180);
+    delay(5000);
     servo_2.write(0);
-    servo_Bed.write(180);
+    servo_Bed.write(360);
   } else {
     servo_2.write(0);
   }
@@ -85,6 +85,8 @@ void loop() {
   if(digitalRead(interaction_5) == HIGH){
     delay(1000);
     servo_Bed.write(180);
+    delay(1000);
+    servo_Bed.write(0);
   }
 
 
