@@ -71,10 +71,10 @@ void loop() {
     servo_2.write(180);
     delay(5000);
     servo_2.write(0);
-    servo_Bed.write(90);
-    delay(1000);
-    servo_Bed.write(0);
-    delay(1000);
+    //servo_Bed.write(90);
+    //delay(1000);
+    //servo_Bed.write(0);
+   //delay(1000);
   } else {
     servo_2.write(0);
     servo_Bed.write(90);
@@ -87,8 +87,8 @@ void loop() {
 
   //Interation 5//
   if(digitalRead(interaction_5) == HIGH){
-    //delay(1000);
     servo_Bed.write(0);
+    delay(1000);
   }
 
 
